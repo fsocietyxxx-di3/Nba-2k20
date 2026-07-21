@@ -1,0 +1,10 @@
+17225
+球员阴影|7b2e7f7cdc|10|3f055ff8|0|0|0|0|r-xp|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so|2162cdc
+球衣亮度|7b2e7f7ddc|10|3f800000|0|0|0|0|r-xp|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so|2162ddc
+球馆打光颜色r|7b3042e440|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155440
+g|7b3042e444|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155444
+b|7b3042e448|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155448
+球衣质感|7b3042e450|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155450
+阴影强度|7b3042e454|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155454
+阴影强度2|7b3042e458|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155458
+光线强度|7b3042e490|10|0|0|0|0|0|rw-p|/data/app/~~g_0fytuODvFgWNNcRMeo4w==/com.t2ksports.nba2k20and-cuHUc8VpxnNio864EcsB0w==/lib/arm64/libnba2k20_clean_opt.so:bss|1155490

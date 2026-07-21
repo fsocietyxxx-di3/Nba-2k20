@@ -1,0 +1,214 @@
+840
+姓|719092a0f8|4|4659a37d|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e70f8
+名|719092a0fc|4|c183637c|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e70fc
+身高|719092a100|10|434b0000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7100
+体重|719092a104|10|437a0000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7104
+年龄|719092a116|1|c0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7116
+球鞋专用|719092a118|1|b5|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7118
+号码1|719092a119|1|df|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7119
+号码2|719092a11a|1|90|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e711a
+国籍|719092a120|1|20|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7120
+国籍|719092a121|1|9b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7121
+位置|719092a141|1|1a|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7141
+投篮惯用手|719092a143|1|80|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7143
+扣篮左右手|719092a144|1|1|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7144
+职业生涯数|719092a198|4|10|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7198
+合同年|719092a19c|4|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e719c
+球鞋细节开始|719092a1b0|4|bc7571ef|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71b0
+Var #7B8458C1B4|719092a1b4|4|479e1f63|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71b4
+Var #7B8458C1B8|719092a1b8|4|e0e44f7e|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71b8
+球鞋细节结束|719092a1bc|4|d4cee617|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71bc
+球鞋颜色|719092a1c5|1|8|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c5
+球鞋颜色|719092a1c6|1|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c6
+身材|719092a1c8|1|a6|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c8
+肤色|719092a1c9|1|88|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c9
+眼睛 眉毛|719092a1ca|1|48|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71ca
+头带|719092a1cb|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cb
+面部颜色|719092a1cc|1|6|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cc
+胡须|719092a1cd|1|29|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cd
+护肘|719092a1ce|1|40|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71ce
+左护腕|719092a1cf|1|71|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cf
+护肩|719092a1d0|1|51|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d0
+右护腕|719092a1d1|1|1|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d1
+左护腿|719092a1d2|1|d|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d2
+护膝|719092a1d3|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d3
+袜子|719092a1d4|1|84|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d4
+护肘颜色|719092a1d5|1|8c|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d5
+护臂颜色|719092a1d6|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d6
+左护腕颜色|719092a1d7|1|b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d7
+右护腕颜色|719092a1d8|1|49|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d8
+护腿颜色|719092a1d9|1|c7|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71d9
+护膝颜色|719092a1da|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71da
+袜子颜色|719092a1db|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71db
+右护腿|719092a1e0|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71e0
+首选扣篮包|719092a200|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7200
+Var #7D8C76D201|719092a201|1|16|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7201
+Var #7D8C76D202|719092a202|1|c|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7202
+Var #7D8C76D203|719092a203|1|17|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7203
+Var #7D8C76D204|719092a204|1|1b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7204
+Var #7D8C76D205|719092a205|1|1e|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7205
+Var #7D8C76D206|719092a206|1|23|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7206
+Var #7D8C76D207|719092a207|1|35|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7207
+Var #7D8C76D208|719092a208|1|3d|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7208
+Var #7D8C76D209|719092a209|1|2f|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7209
+Var #7D8C76D20A|719092a20a|1|2b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720a
+Var #7D8C76D20B|719092a20b|1|3|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720b
+Var #7D8C76D20C|719092a20c|1|28|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720c
+Var #7D8C76D20D|719092a20d|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720d
+扣篮包15|719092a20e|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720e
+罚球动作|719092a20f|1|4f|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e720f
+投篮姿势|719092a210|1|83|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7210
+投篮动作|719092a211|1|6b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7211
+出手速度(21正常85快速-107缓慢)|719092a213|1|6|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7213
+衣服|719092a218|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7218
+转身跳投|719092a219|1|11|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7219
+急停跳投|719092a21a|1|9|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e721a
+后仰跳投|719092a21b|1|1|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e721b
+背身勾手|719092a21c|1|56|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e721c
+护臂|719092a29d|1|20|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e729d
+特殊称号|719092a29e|2|7036|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e729e
+能力值|719092a2b4|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b4
+Var #7D8C76D2B5|719092a2b5|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b5
+Var #7D8C76D2B6|719092a2b6|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b6
+Var #7D8C76D2B7|719092a2b7|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b7
+Var #7D8C76D2B8|719092a2b8|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b8
+Var #7D8C76D2B9|719092a2b9|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72b9
+Var #7D8C76D2BA|719092a2ba|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ba
+Var #7D8C76D2BB|719092a2bb|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72bb
+Var #7D8C76D2BC|719092a2bc|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72bc
+Var #7D8C76D2BD|719092a2bd|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72bd
+Var #7D8C76D2BE|719092a2be|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72be
+Var #7D8C76D2BF|719092a2bf|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72bf
+Var #7D8C76D2C0|719092a2c0|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c0
+Var #7D8C76D2C1|719092a2c1|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c1
+Var #7D8C76D2C2|719092a2c2|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c2
+Var #7D8C76D2C3|719092a2c3|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c3
+Var #7D8C76D2C4|719092a2c4|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c4
+Var #7D8C76D2C5|719092a2c5|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c5
+Var #7D8C76D2C6|719092a2c6|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c6
+Var #7D8C76D2C7|719092a2c7|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c7
+Var #7D8C76D2C8|719092a2c8|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c8
+Var #7D8C76D2C9|719092a2c9|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72c9
+Var #7D8C76D2CA|719092a2ca|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ca
+Var #7D8C76D2CB|719092a2cb|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72cb
+Var #7D8C76D2CC|719092a2cc|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72cc
+Var #7D8C76D2CD|719092a2cd|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72cd
+Var #7D8C76D2CE|719092a2ce|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ce
+Var #7D8C76D2CF|719092a2cf|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72cf
+Var #7D8C76D2D0|719092a2d0|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d0
+Var #7D8C76D2D1|719092a2d1|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d1
+Var #7D8C76D2D2|719092a2d2|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d2
+Var #7D8C76D2D3|719092a2d3|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d3
+Var #7D8C76D2D4|719092a2d4|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d4
+Var #7D8C76D2D5|719092a2d5|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d5
+Var #7D8C76D2D6|719092a2d6|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d6
+Var #7D8C76D2D7|719092a2d7|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d7
+Var #7D8C76D2D8|719092a2d8|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d8
+Var #7D8C76D2D9|719092a2d9|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72d9
+Var #7D8C76D2DA|719092a2da|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72da
+Var #7D8C76D2DB|719092a2db|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72db
+Var #7D8C76D2DC|719092a2dc|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72dc
+能力值|719092a2dd|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72dd
+投篮倾向|719092a2de|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72de
+内线投篮|719092a2df|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72df
+近距离投篮|719092a2e0|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e0
+中距离投篮|719092a2e1|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e1
+三分投篮|719092a2e2|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e2
+突入罚球区|719092a2e3|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e3
+右侧突入|719092a2e4|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e4
+急停跳投|719092a2e5|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e5
+投篮假动作|719092a2e6|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e6
+持球三威胁|719092a2e7|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e7
+不用三威胁|719092a2e8|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e8
+三威胁投篮|719092a2e9|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72e9
+胯下运球|719092a2ea|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ea
+晃人|719092a2eb|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72eb
+直接运球|719092a2ec|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ec
+交叉运球|719092a2ed|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ed
+转身|719092a2ee|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ee
+后撤步|719092a2ef|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ef
+半转身|719092a2f0|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f0
+双交叉运球|719092a2f1|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f1
+背后换手运球|719092a2f2|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f2
+晃人交叉运球|719092a2f3|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f3
+内撤外带|719092a2f4|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f4
+简单突破|719092a2f5|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f5
+攻篮|719092a2f6|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f6
+向外传球|719092a2f7|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f7
+后仰跳投|719092a2f8|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f8
+扣篮|719092a2f9|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72f9
+冲撞|719092a2fa|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72fa
+球感|719092a2fb|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72fb
+背身单打|719092a2fc|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72fc
+挡拆战术与后仰跳投|719092a2fd|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72fd
+转身|719092a2fe|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72fe
+后撤步|719092a2ff|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e72ff
+晃肩投篮|719092a300|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7300
+面对篮筐进攻|719092a301|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7301
+结束背身姿势|719092a302|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7302
+背身|719092a303|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7303
+强行背推|719092a304|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7304
+背身投篮|719092a305|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7305
+背身勾手|719092a306|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7306
+背身后仰|719092a307|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7307
+切入|719092a308|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7308
+跳步投篮|719092a309|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7309
+补篮|719092a30a|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730a
+快速传球|719092a30b|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730b
+空中接力|719092a30c|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730c
+制造犯规|719092a30d|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730d
+切断传球路线|719092a30e|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730e
+制造撞人犯规|719092a30f|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e730f
+持球抢断|719092a310|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7310
+干扰投篮|719092a311|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7311
+犯规|719092a312|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7312
+严重犯规|719092a313|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7313
+打板进篮|719092a314|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7314
+后撤步跳投|719092a315|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7315
+转身跳投|719092a316|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7316
+空中接力传递|719092a317|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7317
+徽章|719092a318|1|7f|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7318
+Var #7D8C76D319|719092a319|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7319
+Var #7D8C76D31A|719092a31a|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731a
+Var #7D8C76D31B|719092a31b|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731b
+Var #7D8C76D31C|719092a31c|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731c
+Var #7D8C76D31D|719092a31d|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731d
+Var #7D8C76D31E|719092a31e|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731e
+Var #7D8C76D31F|719092a31f|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e731f
+Var #7D8C76D320|719092a320|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7320
+Var #7D8C76D321|719092a321|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7321
+Var #7D8C76D322|719092a322|1|ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7322
+徽章|719092a323|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7323
+面部细节开始|719092a328|4|7300ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7328
+Var #7B8458C32C|719092a32c|4|adf40057|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e732c
+Var #7B8458C330|719092a330|4|38000200|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7330
+Var #7B8458C334|719092a334|4|3d00fd|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7334
+Var #7B8458C338|719092a338|4|bd00f9|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7338
+Var #7B8458C33C|719092a33c|4|44ff00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e733c
+Var #7B8458C340|719092a340|4|aa04f800|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7340
+Var #7B8458C344|719092a344|4|fc00c900|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7344
+Var #7B8458C348|719092a348|4|700|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7348
+Var #7B8458C34C|719092a34c|4|b600fd88|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e734c
+Var #7B8458C350|719092a350|4|400a400|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7350
+Var #7B8458C354|719092a354|4|b1180000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7354
+Var #7B8458C358|719092a358|4|30000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7358
+Var #7B8458C35C|719092a35c|4|1900e3fd|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e735c
+Var #7B8458C360|719092a360|4|ae006c00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7360
+Var #7B8458C364|719092a364|4|fa00d100|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7364
+Var #7B8458C368|719092a368|4|6e005b00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7368
+Var #7B8458C36C|719092a36c|4|38006200|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e736c
+Var #7B8458C370|719092a370|4|660000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7370
+Var #7B8458C374|719092a374|4|3d4600b5|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7374
+Var #7B8458C378|719092a378|4|2400|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7378
+Var #7B8458C37C|719092a37c|4|230049|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e737c
+Var #7B8458C380|719092a380|4|1d66|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7380
+面部细节结束|719092a384|4|f8009c|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7384
+Var #7D8C7AFC98|719096cc98|4|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229c98
+Var #7D8C7AFC9C|719096cc9c|4|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229c9c
+球队编码|719096cca0|4|d|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229ca0
+Var #7D8C7AFCA8|719096cca8|4|1e|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229ca8
+Var #7D8C7AFCAC|719096ccac|4|1f|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229cac
+Var #7D8C7AFCB0|719096ccb0|4|1f|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|229cb0
+单节秒数|7191343400|10|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|c00400
+练习赛秒数|719136c980|10|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|c29980
+回放|719154cc80|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|e09c80

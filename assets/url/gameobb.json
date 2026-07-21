@@ -1,0 +1,16 @@
+{
+"gameName":"NBA2K20",
+"saveDir":"android/obb/com.t2ksports.nba2k20and",
+"className":"com.t2ksports.nba2k20and.gameactivity",
+"orientation":"HORIZONTAL",
+
+"obbs":[
+{"downloadUrl":"http://p3.resource.ccplay.cn/media/packages/2021/01/06/1204-52-922/main.98.com.t2ksports.nba2k20and.zip",
+"totalLength":1953173504,
+"zipFileName":"main.98.com.t2ksports.nba2k20and.zip",
+"targetFileName":"main.98.com.t2ksports.nba2k20and.obb"},
+
+{"downloadUrl":"http://p3.resource.ccplay.cn/media/packages/2021/01/06/1204-52-922/patch.98.com.t2ksports.nba2k20and.zip",
+"totalLength":1382148096,
+"zipFileName":"patch.98.com.t2ksports.nba2k20and.zip",
+"targetFileName":"patch.98.com.t2ksports.nba2k20and.obb"}]}

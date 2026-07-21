@@ -1,0 +1,17 @@
+17456
+柱子R|70e4a5c930|10|c0a00000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5c930
+柱子G|70e4a5c934|10|40a00000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5c934
+柱子B|70e4a5c938|10|42a00000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5c938
+柱子亮度|70e4a5c93c|10|40a00000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5c93c
+空地R|70e4a5fe30|10|41000000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5fe30
+空地G|70e4a5fe34|10|40800000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5fe34
+空地B|70e4a5fe38|10|42580000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5fe38
+空地亮度|70e4a5fe3c|10|40a00000|0|0|0|0|rw-p|[anon:libc_malloc]|ca5fe3c
+主空地R|70e4a755a0|10|43000000|0|0|0|0|rw-p|[anon:libc_malloc]|ca755a0
+主空地G|70e4a755a4|10|42680000|0|0|0|0|rw-p|[anon:libc_malloc]|ca755a4
+主空地B|70e4a755a8|10|42480000|0|0|0|0|rw-p|[anon:libc_malloc]|ca755a8
+主空地亮度|70e4a755ac|10|41000000|0|0|0|0|rw-p|[anon:libc_malloc]|ca755ac
+场地R|70e4a75f40|10|42480000|0|0|0|0|rw-p|[anon:libc_malloc]|ca75f40
+场地G|70e4a75f44|10|40800000|0|0|0|0|rw-p|[anon:libc_malloc]|ca75f44
+场地B|70e4a75f48|10|42480000|0|0|0|0|rw-p|[anon:libc_malloc]|ca75f48
+场地亮度|70e4a75f4c|10|41000000|0|0|0|0|rw-p|[anon:libc_malloc]|ca75f4c

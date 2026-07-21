@@ -1,0 +1,33 @@
+loadkey : "JDSAVE"
+改-90|7b8b59b118|1|a6|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7118
+面补改-1|7b8b59b14a|2|ffff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e714a
+身材（不要改）|7b8b59b1c8|1|6e|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c8
+肤色，头型|7b8b59b1c9|1|4d|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c9
+眼睛，发色，眉毛|7b8b59b1ca|1|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71ca
+头戴（64，65）|7b8b59b1cb|1|1|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cb
+面部颜色|7b8b59b1cc|1|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cc
+胡须|7b8b59b1cd|1|2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cd
+面补数据开始|7b8b59b328|4|c90000ff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7328
+Var #716146C32C|7b8b59b32c|4|3565006b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e732c
+Var #716146C330|7b8b59b330|4|15f400|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7330
+Var #716146C334|7b8b59b334|4|e25900|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7334
+Var #716146C338|7b8b59b338|4|716900|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7338
+Var #716146C33C|7b8b59b33c|4|e9fe00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e733c
+Var #716146C340|7b8b59b340|4|5db00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7340
+Var #716146C344|7b8b59b344|4|a50031cd|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7344
+Var #716146C348|7b8b59b348|4|8b750000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7348
+Var #716146C34C|7b8b59b34c|4|9b0000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e734c
+Var #716146C350|7b8b59b350|4|ea00feaf|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7350
+Var #716146C354|7b8b59b354|4|be00af00|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7354
+Var #716146C358|7b8b59b358|4|b200|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7358
+Var #716146C35C|7b8b59b35c|4|5029|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e735c
+Var #716146C360|7b8b59b360|4|39f600f2|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7360
+Var #716146C364|7b8b59b364|4|f50000|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7364
+Var #716146C368|7b8b59b368|4|188c|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7368
+Var #716146C36C|7b8b59b36c|4|6dcc|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e736c
+Var #716146C370|7b8b59b370|4|320018ca|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7370
+Var #716146C374|7b8b59b374|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7374
+Var #716146C378|7b8b59b378|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7378
+Var #716146C37C|7b8b59b37c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e737c
+Var #716146C380|7b8b59b380|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7380
+面补数据结束|7b8b59b384|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-1/lib/arm64/libnba2k20_clean_opt.so:bss|1e7384

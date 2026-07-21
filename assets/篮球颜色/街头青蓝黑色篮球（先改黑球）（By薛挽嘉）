@@ -1,0 +1,4 @@
+947
+Var #77A20FBD5C|77a20fbd5c|10|0|0|0|0|0|rw-p|[anon:libc_malloc]|64fbd5c
+Var #77A20FBD60|77a20fbd60|10|42c60000|0|0|0|0|rw-p|[anon:libc_malloc]|64fbd60
+Var #77A20FBD64|77a20fbd64|10|42c60000|0|0|0|0|rw-p|[anon:libc_malloc]|64fbd64

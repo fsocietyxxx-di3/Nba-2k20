@@ -1,0 +1,38 @@
+1791
+纹身|7860a2e288|4|ffffffff|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e4288
+解说称呼|7860a310e8|2|6242|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e70e8
+姓|7860a310f8|10|53d35740|0|0|0|64|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e70f8
+名|7860a310fc|10|63d33c55|0|0|0|64|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e70fc
+照片|7860a31114|2|1008|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7114
+改-90|7860a31118|1|91|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7118
+面补改-1|7860a3114a|2|1008|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e714a
+身材（不要改）|7860a311c8|1|2e|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c8
+肤色，头型|7860a311c9|1|1b|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c9
+眼睛，发色，眉毛|7860a311ca|1|c8|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71ca
+头戴（64，65）|7860a311cb|1|1|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cb
+面部颜色|7860a311cc|1|84|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cc
+胡须|7860a311cd|1|98|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cd
+面补数据开始|7860a31328|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7328
+Var #716146C32C|7860a3132c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e732c
+Var #716146C330|7860a31330|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7330
+Var #716146C334|7860a31334|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7334
+Var #716146C338|7860a31338|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7338
+Var #716146C33C|7860a3133c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e733c
+Var #716146C340|7860a31340|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7340
+Var #716146C344|7860a31344|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7344
+Var #716146C348|7860a31348|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7348
+Var #716146C34C|7860a3134c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e734c
+Var #716146C350|7860a31350|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7350
+Var #716146C354|7860a31354|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7354
+Var #716146C358|7860a31358|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7358
+Var #716146C35C|7860a3135c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e735c
+Var #716146C360|7860a31360|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7360
+Var #716146C364|7860a31364|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7364
+Var #716146C368|7860a31368|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7368
+Var #716146C36C|7860a3136c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e736c
+Var #716146C370|7860a31370|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7370
+Var #716146C374|7860a31374|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7374
+Var #716146C378|7860a31378|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7378
+Var #716146C37C|7860a3137c|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e737c
+Var #716146C380|7860a31380|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7380
+面补数据结束|7860a31384|4|0|0|0|0|0|rw-p|/data/app/com.t2ksports.nba2k20and-2/lib/arm64/libnba2k20_clean_opt.so:bss|1e7384

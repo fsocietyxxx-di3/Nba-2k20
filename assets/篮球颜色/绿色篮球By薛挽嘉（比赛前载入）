@@ -1,0 +1,4 @@
+2580
+Var #72ADAFBCFC|72adafbcfc|10|0|1|0|0|0|rw-p|[anon:libc_malloc]|64fbcfc
+Var #72ADAFBD00|72adafbd00|10|42fa0000|1|0|0|0|rw-p|[anon:libc_malloc]|64fbd00
+Var #72ADAFBD04|72adafbd04|10|0|1|0|0|0|rw-p|[anon:libc_malloc]|64fbd04

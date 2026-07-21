@@ -1,0 +1,36 @@
+6204
+改-90|6e2c6cb118|1|a2|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7118
+面补改-1|6e2c6cb14a|2|3e1|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e714a
+身材（不要改）|6e2c6cb1c8|1|c2|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c8
+肤色，头型|6e2c6cb1c9|1|22|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71c9
+眼睛，发色，眉毛|6e2c6cb1ca|1|88|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71ca
+头戴（64，65）|6e2c6cb1cb|1|0|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cb
+面部颜色|6e2c6cb1cc|1|87|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cc
+胡须|6e2c6cb1cd|1|28|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e71cd
+面补数据开始|6e2c6cb328|4|950000ff|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7328
+Var #6E2C6CB32C|6e2c6cb32c|4|580b003d|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e732c
+Var #6E2C6CB330|6e2c6cb330|4|a3fc00|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7330
+Var #6E2C6CB334|6e2c6cb334|4|64003e|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7334
+Var #6E2C6CB338|6e2c6cb338|4|22000f|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7338
+Var #6E2C6CB33C|6e2c6cb33c|4|69000016|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e733c
+Var #6E2C6CB340|6e2c6cb340|4|61f9002e|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7340
+Var #6E2C6CB344|6e2c6cb344|4|45a70000|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7344
+Var #6E2C6CB348|6e2c6cb348|4|5d001800|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7348
+Var #6E2C6CB34C|6e2c6cb34c|4|5c00a900|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e734c
+Var #6E2C6CB350|6e2c6cb350|4|3a00|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7350
+Var #6E2C6CB354|6e2c6cb354|4|ab1f0018|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7354
+Var #6E2C6CB358|6e2c6cb358|4|b4008b00|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7358
+Var #6E2C6CB35C|6e2c6cb35c|4|1b00|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e735c
+Var #6E2C6CB360|6e2c6cb360|4|433e|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7360
+Var #6E2C6CB364|6e2c6cb364|4|bd002c01|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7364
+Var #6E2C6CB368|6e2c6cb368|4|c0000|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7368
+Var #6E2C6CB36C|6e2c6cb36c|4|b60007|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e736c
+Var #6E2C6CB370|6e2c6cb370|4|6002eb7|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7370
+Var #6E2C6CB374|6e2c6cb374|4|2a0000|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7374
+Var #6E2C6CB378|6e2c6cb378|4|620006b4|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7378
+Var #6E2C6CB37C|6e2c6cb37c|4|a200|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e737c
+Var #6E2C6CB380|6e2c6cb380|4|100036|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7380
+面补数据结束|6e2c6cb384|4|f000bf|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|1e7384
+改二|6e2c70dc98|4|2|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|229c98
+改二|6e2c70dc9c|4|2|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|229c9c
+球队代码:0-76人，1-雄鹿，2-公牛，3-骑士，4-凯尔特人，5-快船，6-灰熊，7-老鹰，8-热火，9-黄蜂，10-爵士，11-国王，12-尼克斯，13-湖人，14-魔术，15-独行侠，16-篮网，17-掘金，18-步行者，19-鹈鹕，20-活塞，21-猛龙，22-火箭，23-马刺，24-太阳，25-雷霆，26-森林狼，27-开拓者，28-勇士，29-奇才，30-自由球员（生涯里是76人）|6e2c70dca0|4|12|0|0|0|0|rw-p|/data/app/~~nEqlCx0uEiIiJu7c-SEKqQ==/com.t2ksports.nba2k20and--ln-VD7vl4YoJwmswmq1ow==/lib/arm64/libnba2k20_clean_opt.so:bss|229ca0
